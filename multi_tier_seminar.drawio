@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="4ZY9s3_pxrJpkqsmFxY4">
+    <mxGraphModel dx="1067" dy="614" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="370" width="150" x="180" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="370" width="150" x="370" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="370" width="150" x="560" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="370" width="150" x="750" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Presentation tier" vertex="1">
+          <mxGeometry height="60" width="150" x="180" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Web Tier" vertex="1">
+          <mxGeometry height="60" width="150" x="370" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Processing Tier" vertex="1">
+          <mxGeometry height="60" width="150" x="560" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Persistence tier" vertex="1">
+          <mxGeometry height="60" width="150" x="750" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-23" edge="1" parent="1" source="ciDPuVqNmmzzHwhxqlKH-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ciDPuVqNmmzzHwhxqlKH-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Logic for customer and account management, access to customer and account information, transfers between accounts" vertex="1">
+          <mxGeometry height="97.5" width="127" x="571.5" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-20" edge="1" parent="1" source="ciDPuVqNmmzzHwhxqlKH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ciDPuVqNmmzzHwhxqlKH-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Login, form, menu manager, validations" vertex="1">
+          <mxGeometry height="135" width="127" x="381.5" y="281.25" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-18" edge="1" parent="1" source="ciDPuVqNmmzzHwhxqlKH-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ciDPuVqNmmzzHwhxqlKH-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Customer interface" vertex="1">
+          <mxGeometry height="35" width="127" x="191.5" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-24" edge="1" parent="1" source="ciDPuVqNmmzzHwhxqlKH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ciDPuVqNmmzzHwhxqlKH-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bank employees interface" vertex="1">
+          <mxGeometry height="35" width="127" x="191.5" y="281.25" as="geometry" />
+        </mxCell>
+        <mxCell id="ciDPuVqNmmzzHwhxqlKH-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Data for users and employees" vertex="1">
+          <mxGeometry height="97.5" width="127" x="761.5" y="400" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
